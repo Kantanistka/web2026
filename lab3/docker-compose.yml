@@ -1,0 +1,7 @@
+services:
+  api_lab3:
+    build: .
+    ports:
+      - "8003:8000"
+    volumes:
+      - ./logs:/app/logs
