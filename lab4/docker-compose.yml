@@ -1,0 +1,13 @@
+services:
+  api_lab4:
+    build: .
+    ports:
+      - "8004:8000"
+    environment:
+      APP_NAME: "Users Layered API (Lab 4)"
+      APP_VERSION: "1.2.0"
+      DATABASE_URL: "sqlite:///./data/users.db"
+      LOG_LEVEL: "INFO"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
