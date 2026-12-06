@@ -1,0 +1,16 @@
+services:
+  api_lab7:
+    build: .
+    ports:
+      - "8007:8000"
+    environment:
+      APP_NAME: "Users, Transactions & Query Optimization API (Lab 7)"
+      APP_VERSION: "1.5.0"
+      DATABASE_URL: "sqlite:///./data/users.db"
+      LOG_LEVEL: "INFO"
+      JWT_SECRET_KEY: "lab7-secret-key-change-me"
+      JWT_EXPIRE_MINUTES: "60"
+      SLOW_QUERY_THRESHOLD_MS: "0.5"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs

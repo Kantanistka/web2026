@@ -1,0 +1,12 @@
+2026-12-06 22:27:41,113 | WARNING | SLOW QUERY (12.870 ms >= 0.5 ms): SELECT users.id, users.name, users.email, users.password_hash, users.age, users.role, users.balance, users.version FROM users WHERE lower(users.email) = ?
+2026-12-06 22:27:41,343 | WARNING | SLOW QUERY (1.176 ms >= 0.5 ms): INSERT INTO users (name, email, password_hash, age, role, balance, version) VALUES (?, ?, ?, ?, ?, ?, ?)
+2026-12-06 22:27:41,348 | WARNING | SLOW QUERY (0.940 ms >= 0.5 ms): INSERT INTO profiles (user_id, display_name, bio, city) VALUES (?, ?, ?, ?)
+2026-12-06 22:27:41,635 | WARNING | SLOW QUERY (1.942 ms >= 0.5 ms): SELECT users.id, users.name, users.email, users.password_hash, users.age, users.role, users.balance, users.version FROM users WHERE users.id = ?
+2026-12-06 22:27:53,809 | WARNING | SLOW QUERY (0.805 ms >= 0.5 ms): SELECT users.id, users.name, users.email, users.password_hash, users.age, users.role, users.balance, users.version FROM users WHERE lower(users.email) = ?
+2026-12-06 22:27:54,100 | WARNING | SLOW QUERY (1.255 ms >= 0.5 ms): SELECT users.id, users.name, users.email, users.password_hash, users.age, users.role, users.balance, users.version FROM users WHERE users.id = ?
+2026-12-06 22:31:21,147 | WARNING | SLOW QUERY (0.577 ms >= 0.5 ms): UPDATE users SET balance=(users.balance - ?), version=? WHERE users.id = ? AND users.version = ? AND users.balance >= ?
+2026-12-06 22:31:21,150 | WARNING | SLOW QUERY (0.535 ms >= 0.5 ms): INSERT INTO orders (user_id, title, amount, status, created_at) VALUES (?, ?, ?, ?, ?)
+2026-12-06 22:31:21,249 | WARNING | SLOW QUERY (1.153 ms >= 0.5 ms): SELECT orders.id, orders.user_id, orders.title, orders.amount, orders.status, orders.created_at FROM orders WHERE orders.id = ?
+2026-12-06 22:33:22,394 | WARNING | SLOW QUERY (1.007 ms >= 0.5 ms): SELECT users.id, users.name, users.email, users.password_hash, users.age, users.role, users.balance, users.version FROM users WHERE users.id = ?
+2026-12-06 22:33:22,410 | WARNING | SLOW QUERY (1.087 ms >= 0.5 ms): SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.password_hash AS users_password_hash, users.age AS users_age, users.role AS users_role, users.balance AS users_balance, users.version AS users_version FROM users WHERE users.id = ?
+2026-12-06 22:39:14,451 | WARNING | SLOW QUERY (0.518 ms >= 0.5 ms): SELECT orders.id, orders.user_id, orders.title, orders.amount, orders.status, orders.created_at FROM orders WHERE orders.user_id = ? AND orders.status = ? ORDER BY orders.created_at DESC
