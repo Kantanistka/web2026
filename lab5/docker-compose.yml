@@ -1,0 +1,13 @@
+services:
+  api_lab5:
+    build: .
+    ports:
+      - "8005:8000"
+    environment:
+      APP_NAME: "Users Tested API (Lab 5)"
+      APP_VERSION: "1.3.0"
+      DATABASE_URL: "sqlite:///./data/users.db"
+      LOG_LEVEL: "INFO"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
