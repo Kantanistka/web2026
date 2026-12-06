@@ -1,0 +1,14 @@
+2026-12-06 16:21:16,519 | WARNING | users_api | Failed login attempt for email=admin@example.com
+2026-12-06 16:21:16,520 | WARNING | users_api | App error (401 / UNAUTHORIZED) on POST /auth/login: Неверный email или пароль
+2026-12-06 16:23:59,693 | WARNING | users_api | Failed login attempt for email=admin@example.com
+2026-12-06 16:23:59,694 | WARNING | users_api | App error (401 / UNAUTHORIZED) on POST /auth/login: Неверный email или пароль
+2026-12-06 16:29:31,547 | WARNING | users_api | Failed login attempt for email=admin@example.com
+2026-12-06 16:29:31,548 | WARNING | users_api | App error (401 / UNAUTHORIZED) on POST /auth/login: Неверный email или пароль
+2026-12-06 16:45:49,930 | WARNING | users_api | App error (401 / UNAUTHORIZED) on GET /auth/me: Передайте заголовок Authorization: Bearer <token>
+2026-12-06 16:50:47,833 | WARNING | users_api | App error (401 / UNAUTHORIZED) on GET /auth/me: Передайте заголовок Authorization: Bearer <token>
+2026-12-06 16:50:51,006 | WARNING | users_api | App error (401 / UNAUTHORIZED) on GET /auth/me: Передайте заголовок Authorization: Bearer <token>
+2026-12-06 16:50:52,894 | WARNING | users_api | App error (401 / UNAUTHORIZED) on GET /auth/me: Передайте заголовок Authorization: Bearer <token>
+2026-12-06 16:50:58,176 | WARNING | users_api | App error (401 / UNAUTHORIZED) on GET /auth/me: Передайте заголовок Authorization: Bearer <token>
+2026-12-06 16:51:23,043 | WARNING | users_api | App error (401 / UNAUTHORIZED) on GET /auth/me: Передайте заголовок Authorization: Bearer <token>
+2026-12-06 16:51:25,397 | WARNING | users_api | App error (401 / UNAUTHORIZED) on GET /auth/me: Передайте заголовок Authorization: Bearer <token>
+2026-12-06 16:51:26,503 | WARNING | users_api | App error (401 / UNAUTHORIZED) on GET /auth/me: Передайте заголовок Authorization: Bearer <token>

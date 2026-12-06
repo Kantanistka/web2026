@@ -1,0 +1,15 @@
+services:
+  api_lab6:
+    build: .
+    ports:
+      - "8006:8000"
+    environment:
+      APP_NAME: "Users Auth & Profiles API (Lab 6)"
+      APP_VERSION: "1.4.0"
+      DATABASE_URL: "sqlite:///./data/users.db"
+      LOG_LEVEL: "INFO"
+      JWT_SECRET_KEY: "lab6-secret-key-change-me"
+      JWT_EXPIRE_MINUTES: "60"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
